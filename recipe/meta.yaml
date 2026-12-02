@@ -1,4 +1,4 @@
-{% set version = "0.4.9" %}
+{% set version = "0.5.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,7 +9,7 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/tidytree_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/tidytree/tidytree_{{ version }}.tar.gz
-  sha256: f509cb9d78bdcae487a199c30f2edc8865e466501fc89344746c19cdbe7b070e
+  sha256: d06cf8ce09a9d3253863a3ab1f32b651525651a0feb3921b294d989dac355da5
 
 build:
   number: 0
