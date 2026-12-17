@@ -3,7 +3,7 @@
 
 package:
   name: r-tidytree
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: d06cf8ce09a9d3253863a3ab1f32b651525651a0feb3921b294d989dac355da5
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
